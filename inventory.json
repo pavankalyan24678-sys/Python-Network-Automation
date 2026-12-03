@@ -1,0 +1,4 @@
+[
+  {"hostname":"lab-router-2911","platform":"cisco_ios","ip":"192.0.2.1","fixture":"fixtures/router_show_run.txt"},
+  {"hostname":"lab-switch-2960","platform":"cisco_ios","ip":"192.0.2.2","fixture":"fixtures/switch_show_run.txt"}
+]

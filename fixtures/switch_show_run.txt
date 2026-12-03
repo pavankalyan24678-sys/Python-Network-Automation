@@ -1,0 +1,6 @@
+! synthetic lab configuration for demonstration
+hostname lab-switch-2960
+vlan 10
+ name SALES
+vlan 20
+ name IT
